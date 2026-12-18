@@ -1,0 +1,61 @@
+body {
+    background-color: black;
+    font-family: sans-serif;
+    color: white;
+    margin: 7vh 5vw;
+}
+
+h1 {
+    color: white;
+    font-size: 52px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.navbar {
+    color: white;
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    padding: 3px;
+    color: white;
+}
+
+a:link,
+a:visited {
+  color: white;
+}
+
+.assignments {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.individual {
+    padding: 12px;
+}
+
+.backtohome {
+    font-size: 2vh;
+}
+
+img {
+    max-width: 30vw;
+    max-height: 30vh;
+}
+
+.bottomrow {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin: 7vh 7vw;
+}
+
+.assignmentname {
+    text-align: center;
+}
